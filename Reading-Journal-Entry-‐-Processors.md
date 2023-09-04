@@ -5,8 +5,11 @@ What are the types of cache in the processor and what do they do?
 -L2(inside the processor packaging but not inside the cpu)
 -L3(only on some more powerful processors either on die or motherboard)
 
+
 What is the difference between a CPU and a GPU? How do they process information differently?
+
 A gpu is designed specifically to process video and uses hundredss of smaller cores opposed to a cpus less cores that are bigger
+
 What are three different things used to cool processors?
 1.thermal paste fills the tiny gap between the internal heat spreader and the heat sink
 2.heat sink sits above the cpu and draws heat away.
